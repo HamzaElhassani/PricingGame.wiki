@@ -21,10 +21,10 @@ DGH : Notre première prédiction
 pred_c1 : Concurrent 1
 pred_c2 : Concurrent 2
 PP_pred_blend : le modèle blendé
-<img src="https://github.com/HamzaElhassani/PricingGame/blob/master/00-IMG/image1.png" width="500">
-<img src="https://github.com/HamzaElhassani/PricingGame/blob/master/00-IMG/image1.png" width="500">
+<img src="https://github.com/HamzaElhassani/PricingGame/blob/master/00-IMG/image3.png" width="500">
+<img src="https://github.com/HamzaElhassani/PricingGame/blob/master/00-IMG/image4.png" width="500">
+<img src="https://github.com/HamzaElhassani/PricingGame/blob/master/00-IMG/image5.png" width="500">
 Le modèle blend vient écraser les prédictions de notre GLM, nous passons de prédictions qui allaient de 7 à 400 à des prédictions qui vont de 18 à 241.
-
 
 J'ai tenté différent chose sur le blending notamment un XGB par cross validation, ça ne donnait pas des résultats meilleurs que par le GLM.
 
